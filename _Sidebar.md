@@ -1,1 +1,1 @@
-[fundamental ideas]
+[fundamental ideas](ideas)
